@@ -1,5 +1,9 @@
 # EMBERLINE — The Last Mail Run
 
+[![make.fun best flight game](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![make.fun rank](https://make.fun/badge/best-flight-game-20261219-1200/UbeAn1/emberline/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![make.fun reward](https://make.fun/badge/best-flight-game-20261219-1200/UbeAn1/emberline/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+
 A hand-built 3D chase-view flight game for the make.fun **best-flight-game** bounty. One clay
 courier aircraft, twelve ember gates, a canyon at dusk, and a lit strip at Lantern Field that
 wants you on the ground before the light goes.

@@ -1,0 +1,61 @@
+:root {
+  color-scheme: dark;
+  --ink: #07080d;
+}
+
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+body {
+  font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+  color: #fff1d6;
+  -webkit-font-smoothing: antialiased;
+  overscroll-behavior: none;
+}
+
+.stage-wrap {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  background:
+    radial-gradient(ellipse at 50% 42%, #17141d 0%, #0a0910 58%, #05060a 100%);
+}
+
+#stage {
+  display: block;
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: min(100vh, calc(100vw * 9 / 16));
+  background: #0b1528;
+  outline: none;
+  cursor: default;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  box-shadow: 0 30px 90px rgba(0, 0, 0, 0.55);
+}
+
+/* Aspect-correct letterbox on every viewport. */
+@media (min-aspect-ratio: 16/9) {
+  #stage { width: min(100vw, calc(100vh * 16 / 9)); height: auto; aspect-ratio: 16 / 9; }
+}
+@media (max-aspect-ratio: 16/9) {
+  #stage { width: 100vw; height: auto; aspect-ratio: 16 / 9; }
+}
+
+noscript {
+  position: fixed;
+  inset: auto 0 24px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #f4c66d;
+}

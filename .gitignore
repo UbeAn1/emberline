@@ -1,0 +1,5 @@
+# Local build / capture artefacts — the entry rebuilds these from source.
+.shots/
+out/
+out2/
+*.tar.gz

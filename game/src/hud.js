@@ -118,6 +118,14 @@ function drawTop(ctx, flight, world, t, best) {
   veil.addColorStop(1, 'rgba(6,7,11,0)');
   ctx.fillStyle = veil;
   ctx.fillRect(0, 0, WIDTH, 118);
+  // A focused pool of shade behind the clock keeps it crisp when a bright hoop or the low sun
+  // passes directly behind the top-centre strip.
+  const pool = ctx.createRadialGradient(WIDTH / 2, 58, 8, WIDTH / 2, 58, 235);
+  pool.addColorStop(0, 'rgba(6,7,11,0.62)');
+  pool.addColorStop(0.45, 'rgba(6,7,11,0.4)');
+  pool.addColorStop(1, 'rgba(6,7,11,0)');
+  ctx.fillStyle = pool;
+  ctx.fillRect(WIDTH / 2 - 235, 0, 470, 168);
   ctx.restore();
 
   // Brand.

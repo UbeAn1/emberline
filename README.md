@@ -9,8 +9,9 @@ courier aircraft, twelve ember gates, a canyon at dusk, and a lit strip at Lante
 wants you on the ground before the light goes.
 
 Everything is drawn and synthesised in code: no images, no libraries, no network requests, no
-WebGL. One 1280×720 canvas, 16 small ES modules, a fixed 1/120 s simulation step and a seeded
-route.
+WebGL. One 1280×720 canvas, 17 small ES modules, a fixed 1/120 s simulation step and a seeded
+route. Warm woodsmoke embers drift down the canyon and a soft pool of shade keeps the dusk clock
+crisp when a gate hoop or the low sun passes behind it.
 
 ![EMBERLINE cover](screenshots/1-cover.jpg)
 

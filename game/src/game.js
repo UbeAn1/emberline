@@ -15,6 +15,7 @@ import { drawSky, drawVignette } from './sky.js';
 import { drawTerrain } from './terrain.js';
 import { drawRunways } from './runway.js';
 import { drawRings } from './rings.js';
+import { drawEmbers } from './embers.js';
 import { drawAircraft, drawPlaneShadow } from './aircraft.js';
 import { drawHud } from './hud.js';
 import {
@@ -343,6 +344,7 @@ export function createGame(canvas, opts = {}) {
     drawTerrain(ctx, view, t);
     drawRunways(ctx, view, t);
     drawRings(ctx, view, world, flight, t);
+    drawEmbers(ctx, view, flight, t, seed);
     drawPlaneShadow(ctx, flight, view);
     drawAircraft(ctx, flight, view, t);
     drawVignette(ctx);
